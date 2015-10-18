@@ -1,1 +1,1 @@
-Copyright (C) 2015 Stuart Scott
+Copyright (C) 2015 Stuart Scott. Licensed under the [GNU General Public License](http://www.gnu.org/licenses/).
