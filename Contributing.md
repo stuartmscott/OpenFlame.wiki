@@ -18,8 +18,11 @@ Please ensure contributions to the project
 - are high-quality, useful and aligned with the direction of the project.
 - includes enough tests to convince peers of its quality, efficiency and stability.
 - compiles, runs, and passes all tests.
-- complies with the style guide.
+- complies with the style and commit message guides.
 - are your copyright or you have the owners permission.
+
+## Commit Message
+Commit messages should start with a single-line title which give a quick outline of the commit, followed by a blank line and then one or more paragraphs which describe the changes in more detail.
 
 ## Copyright
 By contributing to the project, contributors agree to assign the contribution's copyright to the project's owner, to be licensed under the same terms as the rest of the project.
