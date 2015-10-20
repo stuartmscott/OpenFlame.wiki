@@ -1,1 +1,1 @@
-Copyright (C) 2015 Stuart Scott. Licensed under the [GNU General Public License](http://www.gnu.org/licenses/).
+Copyright (C) 2015 OpenFlame Project. Licensed under the [GNU General Public License](http://www.gnu.org/licenses/).
