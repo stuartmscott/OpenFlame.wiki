@@ -19,7 +19,7 @@ Please ensure contributions to the project
 - includes enough tests to convince peers of its quality, efficiency and stability.
 - compiles, runs, and passes all tests.
 - complies with the style and commit message guides.
-- are your copyright or you have the owners permission.
+- are your copyright or you have the owner's permission.
 
 ## Commit Message
 Commit messages should start with a single-line title which gives a quick outline of the commit, followed by a blank line and then one or more paragraphs which describe the changes in more detail.
@@ -34,4 +34,4 @@ The body should explain in detail what this commit does and why this is the best
 The message should contain all information to help peers understand the change, even if they read it long after the commit was made. For example, if a commit fixes a bug, the message should have a link to the bug after the body. Or if the commit is related to larger change, it should have a link to other commits and/or documents.
 
 ## Copyright
-By contributing to the project, contributors agree to assign the contribution's copyright to the project's owner, to be licensed under the same terms as the rest of the project.
+By contributing to the project, contributors agree to assign the contribution's copyright to the project, to be licensed under the same terms as the rest of the project.
