@@ -4,7 +4,7 @@ The following header should be included at the top of all source files.
 ## Plain Text
     The OpenFlame Project <http://openflame.github.io/OpenFlame/>.
 
-    Copyright (C) 2015 Stuart Scott
+    Copyright (C) 2015 OpenFlame Project
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -24,7 +24,7 @@ The following header should be included at the top of all source files.
     /*
      * The OpenFlame Project <http://openflame.github.io/OpenFlame/>.
      *
-     * Copyright (C) 2015 Stuart Scott
+     * Copyright (C) 2015 OpenFlame Project
      *
      * This program is free software: you can redistribute it and/or modify
      * it under the terms of the GNU General Public License as published by
@@ -44,7 +44,7 @@ The following header should be included at the top of all source files.
     <!--
     The OpenFlame Project <http://openflame.github.io/OpenFlame/>.
 
-    Copyright (C) 2015 Stuart Scott
+    Copyright (C) 2015 OpenFlame Project
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
