@@ -1,6 +1,6 @@
 ## File Structure
 Each source code file contains:
-- Header, see documentation/Headers.txt
+- Header, see the [Wiki](https://github.com/OpenFlame/OpenFlame/wiki/Headers)
 - Package statement
 - Import statements
 - Exactly one top-level class
