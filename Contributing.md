@@ -1,6 +1,6 @@
 # Contributing
 
-This project is released with a Code of Conduct. By participating in this project you agree to abide by its terms.
+This project has a Code of Conduct and by participating in this project you agree to abide by its terms.
 
 For bug fixes, documentation changes, and small features:
 
@@ -22,16 +22,16 @@ Please ensure contributions to the project
 - are your copyright or you have the owner's permission.
 
 ## Commit Message
-Commit messages should start with a single-line title which gives a quick outline of the commit, followed by a blank line and then one or more paragraphs which describe the changes in more detail.
+Commit messages start with a title which gives a quick outline of the commit, followed by a blank line and then a body which describe the changes in more detail, if necessary.
 
 ### Title
-The title should be a single line which gives a high-level description of the commit. A simple test is the write the title such that it completes the sentence "If submitted, this commit will ".
+The title should be a single line which gives a high-level description of the commit. A simple test is to write the title such that it completes the sentence "If submitted, this commit will...".
 
 ### Body
-The body should explain in detail what this commit does and why this is the best implementation.
+The body should explain in detail what this commit does and how, why it is needed, and why it is the best approach.
 
 ### Extra
-The message should contain all information to help peers understand the change, even if they read it long after the commit was made. For example, if a commit fixes a bug, the message should have a link to the bug after the body. Or if the commit is related to larger change, it should have a link to other commits and/or documents.
+The message should contain all information to help peers understand the change, even if they read it long after the commit was made. For example, if a commit fixes a bug, the message should have a link to it. Or if the commit is related to larger change, it should have a link to its accompanying commits, discussions and/or documents.
 
 ## Copyright
 By contributing to the project, contributors agree to assign the contribution's copyright to the project, to be licensed under the same terms as the rest of the project.
