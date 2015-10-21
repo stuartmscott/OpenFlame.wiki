@@ -1,7 +1,7 @@
 ## File Structure
-Each source code file contains:
-- Header, see the [Wiki](https://github.com/OpenFlame/OpenFlame/wiki/Headers)
-- Package statement
+Each Java source code should contain:
+- A Header (see [Wiki](https://github.com/OpenFlame/OpenFlame/wiki/Headers))
+- A package declaration
 - Import statements
 - Exactly one top-level class
 
@@ -16,11 +16,13 @@ Import only what you use, in alphabetical order.
 - Separate blocks of similar imports with a blank line.
 
 ### Spacing
-A single space to separate parts, do not indent the initialization to line-up with another declaration on an adjacent line.
+A single space to separate parts, do not indent the initialization to line-up with another declaration on an adjacent line - the entire file should not need to be reformatted every time someone make a change just to line things up.
 
 **Good**
 
     int c = a + b;
+    int diff = a - b;
+    String message = "Hello World!";
 
     for (int i = 0; i < count; i++) {
         start(i);
