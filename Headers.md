@@ -2,7 +2,7 @@
 The following header should be included at the top of all source files.
 
 ## Plain Text
-    The OpenFlame Project <http://openflame.github.io/OpenFlame/>.
+    The OpenFlame Project <http://stuartmscott.github.io/OpenFlame/>.
 
     Copyright (C) 2015 OpenFlame Project
 
@@ -22,7 +22,7 @@ The following header should be included at the top of all source files.
 ## Java/C/C++
 
     /*
-     * The OpenFlame Project <http://openflame.github.io/OpenFlame/>.
+     * The OpenFlame Project <http://stuartmscott.github.io/OpenFlame/>.
      *
      * Copyright (C) 2015 OpenFlame Project
      *
@@ -42,7 +42,7 @@ The following header should be included at the top of all source files.
 
 ## XML
     <!--
-    The OpenFlame Project <http://openflame.github.io/OpenFlame/>.
+    The OpenFlame Project <http://stuartmscott.github.io/OpenFlame/>.
 
     Copyright (C) 2015 OpenFlame Project
 
