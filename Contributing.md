@@ -4,7 +4,7 @@ This project has a Code of Conduct and by participating in this project you agre
 
 For bug fixes, documentation changes, and small features:
 
-1. Fork it ( <https://github.com/OpenFlame/OpenFlame/fork> ).
+1. Fork it ( <https://github.com/stuartmscott/OpenFlame/fork> ).
 2. Create your feature branch (`git checkout -b my-new-feature`).
 3. Commit your changes (`git commit -am 'Add some feature'`).
 4. Push to the branch (`git push origin my-new-feature`).
